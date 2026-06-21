@@ -1,1 +1,1 @@
-Welcome to teh proj
+Welcome to the proj
